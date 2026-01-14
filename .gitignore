@@ -1,0 +1,41 @@
+# Java/Maven
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+*.class
+*.jar
+*.war
+*.ear
+
+# Node/React
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads (optional - if you want to exclude uploaded images)
+backend/uploads/
+
+# Environment variables
+.env
+*.env
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
